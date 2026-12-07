@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "product": "SHome",
-  "version": "8.6.6",
-  "tag": "v8.6.6",
+  "version": "8.6.7",
+  "tag": "v8.6.7",
   "assets": {
     "arm64-v8a": {
       "file": "app-arm64-v8a-release.apk",
-      "url": "https://github.com/votsurx/SHome-Releases/releases/download/v8.6.6/app-arm64-v8a-release.apk"
+      "url": "https://github.com/votsurx/SHome-Releases/releases/download/v8.6.7/app-arm64-v8a-release.apk"
     },
     "armeabi-v7a": {
       "file": "app-armeabi-v7a-release.apk",
-      "url": "https://github.com/votsurx/SHome-Releases/releases/download/v8.6.6/app-armeabi-v7a-release.apk"
+      "url": "https://github.com/votsurx/SHome-Releases/releases/download/v8.6.7/app-armeabi-v7a-release.apk"
     },
     "x86_64": {
       "file": "app-x86_64-release.apk",
-      "url": "https://github.com/votsurx/SHome-Releases/releases/download/v8.6.6/app-x86_64-release.apk"
+      "url": "https://github.com/votsurx/SHome-Releases/releases/download/v8.6.7/app-x86_64-release.apk"
     }
   }
 }
