@@ -110,7 +110,7 @@
 <ul>
     <li><strong>Демо</strong> (бесплатно): 1 устройство, вкл/выкл.</li>
     <li><strong>Триал</strong> (14 дней): все функции, автоматически.</li>
-    <li><strong>Pro</strong> (платно, бессрочно): все функции, ключ, привязка к устройству.</li>
+    <li><strong>Pro</strong> (платно,yf 1 год, бессрочно): все функции, ключ, привязка к устройству.</li>
 </ul>
 <p>Подробнее: <a href="settings/pro.html">Pro-лицензия</a>.</p>
 
@@ -118,47 +118,12 @@
 <ul>
     <li>Данные хранятся <strong>локально</strong> (SQLite, SecureStorage).</li>
     <li><code>androidId</code> — только для привязки Pro-ключа.</li>
-    <li>Геолокация — только для presence, не передаётся.</li>
     <li>Без Firebase Analytics / Crashlytics.</li>
 </ul>
 <p>Подробнее: <a href="privacy.html">Политика конфиденциальности</a>.</p>
 
-<h2>Архитектура (для разработчиков)</h2>
-
-<h3>Стек</h3>
-<ul>
-    <li><strong>Flutter</strong> + <strong>Dart 3</strong>.</li>
-    <li><strong>Riverpod</strong> — управление состоянием.</li>
-    <li><strong>GoRouter</strong> — навигация.</li>
-    <li><strong>getIt</strong> — DI.</li>
-    <li><strong>sqflite</strong> — SQLite.</li>
-    <li><strong>flutter_secure_storage</strong> — SecureStorage.</li>
-</ul>
-
-<h3>Структура</h3>
-<pre><code>lib/
-├── application/   # провайдеры, модели, сервисы, роутер
-├── data/          # БД, протоколы (Tuya, Zigbee), сервисы
-├── domain/        # модели, репозитории (интерфейсы)
-├── di/            # getIt (DI)
-├── presentation/  # экраны, виджеты, тема
-├── l10n/          # локализация
-└── PRO/           # лицензирование (изолированный модуль)</code></pre>
-
-<h3>Модуль PRO</h3>
-<pre><code>lib/PRO/
-├── domain/models/license.dart          # LicenseType, AppFeature, LicenseState
-├── data/services/
-│   ├── device_id_service.dart          # androidId
-│   ├── license_key_validator.dart      # HMAC-проверка
-│   └── license_service.dart            # initialize/startTrial/activate
-├── application/state/license_provider.dart
-└── presentation/
-    ├── widgets/                        # ProGuard, ProLockedScreen, ...
-    └── screens/pro_activate_screen.dart</code></pre>
-
 <h3>Тесты</h3>
-<pre><code>flutter test test/PRO/    # 52 теста</code></pre>
+<pre><code>flutter test     # 202 теста</code></pre>
 
 <h2>Документация</h2>
 <ul>
