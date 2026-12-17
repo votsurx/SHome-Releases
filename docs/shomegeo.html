@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SHomeGEO — Android-приложение-компаньон для определения присутствия в системе SHome.">
+    <title>SHomeGEO — приложение-компаньон SHome</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+    <a href="index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;">
+        <img src="assets/logo.png" alt="SHome" onerror="this.style.display='none'">
+        <h1>SHome</h1>
+    </a>
+</header>
+
+<nav>
+    <a href="index.html">Главная</a>
+    <a href="philosophy.html">Философия</a>
+    <a href="readme.html">Описание</a>
+    <a href="shomegeo.html">SHomeGEO</a>
+    <a href="settings/tuya.html">Документация</a>
+    <a href="licenses.html">Лицензии</a>
+    <a href="privacy.html">Политика</a>
+    <a href="https://github.com/votsurx/SHome-Releases"
+       target="_blank" rel="noopener noreferrer">GitHub</a>
+</nav>
+
+<main>
+    <section class="card">
+        <h1>SHomeGEO</h1>
+        <p><strong>Приложение-компаньон для SHome на Android.</strong></p>
+        <p>
+            SHomeGEO помогает основной системе SHome определять присутствие
+            выбранного телефона. Компаньон не заменяет SHome: для его работы
+            необходимы установленное основное приложение и сопряжение между
+            приложениями.
+        </p>
+        <p>
+            <a class="btn"
+               href="https://github.com/votsurx/SHomeGEO-Releases/releases/latest"
+               target="_blank" rel="noopener noreferrer">
+                ⬇ Скачать последнюю версию
+            </a>
+            <a class="btn btn-secondary"
+               href="https://github.com/votsurx/SHomeGEO-Releases"
+               target="_blank" rel="noopener noreferrer">
+                Открыть репозиторий релизов
+            </a>
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Как это работает</h2>
+        <ol>
+            <li>В SHome создаётся QR-код сопряжения.</li>
+            <li>SHomeGEO сканирует QR-код и сохраняет сопряжение.</li>
+            <li>Компаньон периодически отправляет SHome зашифрованный
+                проверочный запрос по локальной сети.</li>
+            <li>После двух последовательных неудачных запросов SHomeGEO может
+                получить координаты телефона.</li>
+            <li>Если пользователь настроил Mail.ru Cloud, компаньон загружает
+                туда зашифрованную запись присутствия.</li>
+        </ol>
+        <p>
+            Для фоновой работы Android показывает постоянное системное
+            уведомление. Геолокация и облачный источник присутствия требуют
+            соответствующих настроек и разрешений пользователя.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Конфиденциальность и безопасность</h2>
+        <ul>
+            <li>Проверочный запрос к SHome шифруется на уровне приложения и
+                отправляется по локальной сети.</li>
+            <li>Запись присутствия шифруется в приложении AES-256-GCM до
+                передачи в Mail.ru Cloud.</li>
+            <li>Соединение с WebDAV Mail.ru Cloud использует HTTPS.</li>
+            <li>Пользователь может отключить отслеживание в настройках
+                приложения.</li>
+        </ul>
+        <p>
+            <a href="privacy.html">Политика конфиденциальности SHome</a>
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Релизы и поддержка</h2>
+        <p>
+            APK и заметки к версиям публикуются в публичном репозитории
+            релизов SHomeGEO:
+            <a href="https://github.com/votsurx/SHomeGEO-Releases"
+               target="_blank" rel="noopener noreferrer">
+                github.com/votsurx/SHomeGEO-Releases
+            </a>.
+        </p>
+        <p>
+            Поддержка: <a href="mailto:votsurx@gmail.com">votsurx@gmail.com</a>
+        </p>
+    </section>
+</main>
+
+<footer>
+    © 2026 votsurX · SHomeGEO ·
+    <a href="mailto:votsurx@gmail.com">votsurx@gmail.com</a>
+</footer>
+</body>
+</html>
